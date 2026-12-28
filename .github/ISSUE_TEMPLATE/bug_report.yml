@@ -1,0 +1,73 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in MindGrid.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! Clear steps help us fix issues faster.
+
+  - type: input
+    id: summary
+    attributes:
+      label: Short Summary
+      description: One-sentence description of what went wrong.
+      placeholder: Minimap camera box drifts after resizing the window
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: List the exact actions needed to see the bug.
+      placeholder: |
+        1. Open MindGrid and load the Exam Revision template
+        2. Collapse two branches
+        3. Click "Export SVG"
+        4. See error...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Expected vs. Actual Behavior
+      description: What should have happened, and what actually happened?
+      placeholder: |
+        **Expected:** ...
+        **Actual:** ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Browser / OS
+      options:
+        - Chrome — Windows
+        - Chrome — macOS
+        - Chrome — Linux
+        - Edge — Windows
+        - Firefox — Windows / macOS / Linux
+        - Safari — macOS
+        - Safari — iOS / iPadOS
+        - Other (mention below)
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachment
+    attributes:
+      label: Optional Screenshot or JSON Export
+      description: Paste a screenshot, console error, or minimal exported `.mindgrid.json` snippet if helpful.
+      placeholder: Drag & drop images here, or paste relevant error logs.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submit Checklist
+      options:
+        - label: I searched existing issues to confirm this bug has not already been reported.
+          required: true

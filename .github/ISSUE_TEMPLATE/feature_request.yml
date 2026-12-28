@@ -1,0 +1,51 @@
+name: Feature Request
+description: Suggest a new capability or workflow improvement for MindGrid.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We love hearing how students, educators, and makers use MindGrid! Tell us about your idea below.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Use Case
+      description: Describe the student, teaching, revision, or project-planning workflow this helps with.
+      placeholder: When revising for Biology exams, I want to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: How should the feature work from a user's perspective?
+      placeholder: Add a toggle or shortcut that lets users...
+    validations:
+      required: true
+
+  - type: textarea
+    id: ui_impact
+    attributes:
+      label: UI / UX Impact
+      description: Does this affect the canvas, floating toolbars, inspector drawer, command palette, or exports?
+      placeholder: Adds a compact button in the left toolbar and a ⌘K command.
+
+  - type: dropdown
+    id: willing_pr
+    attributes:
+      label: Are you willing to submit a PR for this?
+      options:
+        - Yes, I would love to build it!
+        - Maybe, with a bit of guidance
+        - No, just sharing the idea
+    validations:
+      required: true
+
+  - type: textarea
+    id: mockup
+    attributes:
+      label: Optional Mockup / Inspiration
+      description: Link or drop a quick sketch, Excalidraw/Figma frame, or reference example.

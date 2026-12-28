@@ -1,0 +1,56 @@
+name: Template Proposal
+description: Propose a new starter mind map template for students, educators, or creators.
+title: "[Template] "
+labels: ["template", "good first issue"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        New templates live in `src/data/templates.ts`. See `CONTRIBUTING.md` for the exact schema!
+
+  - type: input
+    id: template_name
+    attributes:
+      label: Template Name
+      placeholder: Cornell Notes Revision
+    validations:
+      required: true
+
+  - type: dropdown
+    id: use_case
+    attributes:
+      label: Target Use Case
+      options:
+        - Exam Revision
+        - NEA / Coursework Research
+        - Project Planning
+        - Essay Planning & Structuring
+        - Required Practical / Lab Prep
+        - Curriculum Topic Links
+        - Topic Intro / Summary
+        - Quick Brainstorming
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: outline
+    attributes:
+      label: Core Branches & Nodes Outline
+      description: Share the central node and main branch hierarchy you recommend.
+      placeholder: |
+        - Root: Lecture / Topic Title
+          - Cues & Key Questions
+          - Main Notes & Examples
+          - Formulas / Key Terms
+          - 2-Sentence Summary
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: pr_offer
+    attributes:
+      label: Contribution
+      options:
+        - label: I am willing to open a PR adding this template to `src/data/templates.ts`.
+          required: false
